@@ -1,21 +1,13 @@
-# React + TypeScript + Vite
+# vite-react
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Sovereign AIOS Node** • `Constellation25/vite-react` • License: `Apache-2.0`
 
-While this project uses React, Vite supports many popular JS frameworks. [See all the supported frameworks](https://vitejs.dev/guide/#scaffolding-your-first-vite-project).
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_3_PORTALS_CANVAS` — End-user web portal, interactive canvas & sponsorship UI.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=vite-react&repo=Constellation25/vite-react)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=vite-react&repo=Constellation25/vite-react)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/vite-react_aios.ipynb` | `Dockerfile` | `vercel.json`
 
-## Deploy Your Own
-
-Deploy your own Vite project with Vercel.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/framework-boilerplates/vite-react&template=vite-react)
-
-_Live Example: https://vite-react-example.vercel.app_
-
-### Deploying From Your Terminal
-
-You can deploy your new Vite project with a single command from your terminal using [Vercel CLI](https://vercel.com/download):
-
-```shell
-$ vercel
-```
+## Verified Codebase Stack (16 Files)
+`{"HTML": 1, "CSS": 2, "JS": 1, "TS": 2}`

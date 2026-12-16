@@ -1,0 +1,11 @@
+{
+  "node": "vite-react",
+  "repo": "Constellation25/vite-react",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/vite-react_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 16,
+  "ts": "2026-12-16T12:58:17Z"
+}
